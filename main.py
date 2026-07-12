@@ -103,7 +103,7 @@ while True:
 
     elif choice == 12:
 
-        print("\n========== IMAGE INFORMATION ==========")
+        print("========== IMAGE INFORMATION ==========")
         print("Type:", type(image))
         print("Shape:", image.shape)
         print("Dimensions:", image.ndim)
@@ -115,7 +115,7 @@ while True:
         print("Pixel [100,100]:", image[100,100])
 
     elif choice == 0:
-        print("\nThank you for using NumPy Image Editor!")
+        print("Thank you for using NumPy Image Editor!")
         break
 
     else:
